@@ -2,21 +2,21 @@ At the end of mettamorph.scm in the SCHEME FUNCTIONS DIRECT USAGE section, one c
 
 ```
 ;custom Scheme function:
-(define (callScheme num)
+(define (SchemeFunc num)
         42)
 
 ;custom C function:
 #>
-int callC(int test)
+int CFunc(int test)
 {
     return 42;
 }
 <#
-(define callC (foreign-safe-lambda int "callC" int))
+(define CFunc (foreign-safe-lambda int "CFunc" int))
 ```
 In MeTTa:
 
 ```
-!(callC 1)
-!(callScehem 1)
+!(CFunc 1)
+!(SchemeFunc 1)
 ```
