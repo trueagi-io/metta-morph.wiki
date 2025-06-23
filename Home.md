@@ -1,1 +1,3 @@
 Welcome to the metta-morph wiki!
+
+Please check out https://github.com/trueagi-io/metta-morph/wiki/Core-functionalities
