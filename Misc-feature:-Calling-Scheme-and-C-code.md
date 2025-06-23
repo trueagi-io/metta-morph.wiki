@@ -1,6 +1,9 @@
-At the end of mettamorph.scm in the SCHEME FUNCTIONS DIRECT USAGE section, one can not only make MeTTa aware of Scheme functions but also freely write own Scheme or C functions:
+At the end of mettamorph.scm in the SCHEME FUNCTIONS DIRECT USAGE section, one can not only make MeTTa aware of Scheme functions but also freely write own Scheme or C functions. This might come handy if you want to interop with existing Scheme functions or high-performance codes.
 
 ```
+;MeTTa function simply using a Scheme library function:
+(define index-atom list-ref)
+
 ;custom Scheme function:
 (define (SchemeFunc num)
         42)
@@ -17,6 +20,7 @@ int CFunc(int test)
 In MeTTa:
 
 ```
+!(index-atom (1 2 3) 1)
 !(CFunc 1)
 !(SchemeFunc 1)
 ```
