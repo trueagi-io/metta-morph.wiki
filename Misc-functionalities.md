@@ -31,7 +31,7 @@ In MeTTa:
 
 ### Using MeTTa features in Scheme
 
-Additionally since MeTTa is implemented with Macros, in the Scheme code file one has access to MeTTa features, whereby the MeTTa language constructs are upper-case to distinguish them from the Scheme counterparts:
+Additionally since MeTTa is implemented with Macros, at the bottom of mettamorph.scm one has access to MeTTa features, whereby the MeTTa language constructs are upper-case to distinguish them from the Scheme counterparts:
 
 ```
 (= (mytest $A)
