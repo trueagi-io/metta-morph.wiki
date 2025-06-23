@@ -1,6 +1,6 @@
 Here we see possibilities that are beyond the standard use of MeTTa-Morph.
 
-### Calling Scheme and C code and using MeTTa features in Scheme
+### Calling Scheme and C code
 
 At the end of mettamorph.scm in the SCHEME FUNCTIONS DIRECT USAGE section, one can not only make MeTTa aware of Scheme functions but also freely write own Scheme or C functions. This might come handy if you want to interop with existing Scheme functions or high-performance codes.
 
@@ -28,6 +28,8 @@ In MeTTa:
 !(CFunc 1)
 !(SchemeFunc 1)
 ```
+
+### Using MeTTa features in Scheme
 
 Additionally since MeTTa is implemented with Macros, in the Scheme code file one has access to MeTTa features, whereby the MeTTa language constructs are upper-case to distinguish them from the Scheme counterparts:
 
