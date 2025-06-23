@@ -27,7 +27,9 @@ In MeTTa:
 
 Additionally since MeTTa is implemented with Macros, in the Scheme code file one has access to MeTTa features, whereby the MeTTa language constructs are upper-case to distinguish them from the Scheme counterparts:
 
+```
 (= (mytest $A)
    (Let $X 3
         (If (== $X 3)
             ('the 'answer 'to 'everything $A 'wuza))))
+```
