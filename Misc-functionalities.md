@@ -40,4 +40,4 @@ Additionally since MeTTa is implemented with Macros, at the bottom of mettamorph
             ('just 'a 'number $A) 'nope)))
 ```
 
-These syntactic distinctions are of course not needed when Mettamorph is used in the standard way, as it then assumes MeTTa construct by default and the autoquote.py post-processing step analyzes which are functions and which are symbols.
+These syntactic distinctions are of course not needed when Mettamorph is used in the standard way, as it then assumes MeTTa constructs by default and the autoquote.py post-processing step analyzes which are functions and which are symbols.
