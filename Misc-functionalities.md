@@ -37,5 +37,5 @@ Additionally since MeTTa is implemented with Macros, at the bottom of mettamorph
 (= (mytest $A)
    (Let $X 3
         (If (== $X 3)
-            ('the 'answer 'to 'everything $A 'wuza))))
+            ('the 'answer 'to 'everything $A 'wuza) 'nope)))
 ```
