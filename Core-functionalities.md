@@ -1,7 +1,5 @@
 ### Using MeTTa‐Morph from MeTTa
 
-Please see https://github.com/trueagi-io/metta-morph/tree/main/extend
-
 From file:
 ```
 !(import! &self mettamorph)
@@ -26,3 +24,5 @@ Or from a Tuple:
 YOUR_METTA_CODE
 ))
 ```
+
+For concrete examples please check out see [Compilation invocation examples](https://github.com/trueagi-io/metta-morph/tree/main/extend).
