@@ -16,5 +16,7 @@ int callC(int test)
 ```
 In MeTTa:
 
+```
 !(callC 1)
 !(callScehem 1)
+```
